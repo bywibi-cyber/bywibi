@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script>
+      fetch("./component/header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.head.innerHTML += data;
+        });
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "By Wibi",
+        "url": "https://www.bywibi.com/",
+        "logo": "./assets/favicon.ico",
+        "description": "An independent illustration studio led by Byan S. Wibawanto, inspired by post-World War II art and cultural movements, creating iconic designs for film and music enthusiasts.",
+        "founder": {
+          "@type": "Person",
+          "name": "Byan S. Wibawanto"
+        },
+        "sameAs": [
+          "https://www.instagram.com/bywibi/"
+        ]
+      }
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Home | BYWIBI | An Independent Illustration Studio
+    </title>
+    <meta name="developer" content="dcardgm.com" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/nav.css" />
+    <link rel="stylesheet" href="./css/index.css" />
+
+    <script
+      type="module"
+      src="./js/spline-viewer.js"
+    ></script>
+  </head>
+  <body>
+    <div class="logo">
+      <div class="logo-wrapper">
+        <a href="index.html">BY<br />WIBI</a>
+      </div>
+    </div>
+    <!-- toggle btn -->
+    <div class="btn" id="toggle-btn">
+      <img src="./assets/tgl-btn.svg" alt="" class="tgl-btn" />
+      <div id="hamburger">
+        <span></span>
+      </div>
+    </div>
+
+    <!-- svg overlay -->
+    <div class="overlay">
+      <svg viewBox="0 0 350 1000">
+        <path d="M0 2S175 1 500 1s500 1 500 1V0H0Z"></path>
+      </svg>
+    </div>
+
+    <!-- menu items -->
+    <div class="menu">
+      <div class="primary-menu">
+        <div class="menu-container">
+          <div class="wrapper">
+            <div class="menu-item">
+              <a href="index.html"><span>I</span>Index</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+
+            <div class="menu-item">
+              <a href="./pages/work.html"><span>II</span>Work</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+
+            <div class="menu-item">
+              <a href="./pages/about.html"><span>III</span>About</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="secondary-menu">
+        <div class="menu-container">
+          <div class="wrapper">
+            <div class="menu-item">
+              <a href="./pages/gallery.html">Gallery</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+
+            <div class="menu-item">
+              <a href="./pages/contact.html">Contact</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="index">
+      <div class="home-img">
+        <img src="./assets/home.jpg" alt="" />
+      </div>
+      <div class="index-container">
+        <div class="i-hero">
+          <div class="row row-2">
+            <h1>An Independent</h1>
+            <div class="h1-revealer"></div>
+          </div>
+          <div class="row row-1">
+            <h1>Illustration</h1>
+            <div class="h1-revealer"></div>
+          </div>
+          <div class="row row-2">
+            <h1>Studio</h1>
+            <div class="h1-revealer"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="index-footer">
+      <p>
+        Run by creativity and fueled by passion<br />
+        serious art deserves a bit of fun!
+      </p>
+    </div>
+  </body>
+  <script src="./js/gsap.min.js"></script>
+  <script src="./js/CSSRulePlugin.min.js"></script>
+  <script src="./js/script.js"></script>
+  <script src="./js/index-animations.js"></script>
+</html>

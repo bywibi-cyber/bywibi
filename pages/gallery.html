@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script>
+      fetch("../component/header.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.head.innerHTML += data;
+        });
+    </script>
+    
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | BYWIBI | An Independent Illustration Studio</title>
+    <meta name="developer" content="dcardgm.com" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/nav.css" />
+    <link rel="stylesheet" href="../css/gallery.css" />
+  </head>
+  <body>
+    <div class="logo">
+      <div class="logo-wrapper">
+        <a href="../index.html">BY<br />WIBI</a>
+      </div>
+    </div>
+    <!-- toggle btn -->
+    <div class="btn" id="toggle-btn">
+      <img src="../assets/tgl-btn.svg" alt="" class="tgl-btn" />
+      <div id="hamburger">
+        <span></span>
+      </div>
+    </div>
+
+    <!-- svg overlay -->
+    <div class="overlay">
+      <svg viewBox="0 0 350 1000">
+        <path d="M0 2S175 1 500 1s500 1 500 1V0H0Z"></path>
+      </svg>
+    </div>
+
+    <!-- menu items -->
+    <div class="menu">
+      <div class="primary-menu">
+        <div class="menu-container">
+          <div class="wrapper">
+            <div class="menu-item">
+              <a href="../index.html"><span>I</span>Index</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+
+            <div class="menu-item">
+              <a href="./work.html"><span>II</span>Work</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+
+            <div class="menu-item">
+              <a href="./about.html"><span>III</span>About</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="secondary-menu">
+        <div class="menu-container">
+          <div class="wrapper">
+            <div class="menu-item">
+              <a href="./gallery.html">Gallery</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+
+            <div class="menu-item">
+              <a href="./contact.html">Contact</a>
+              <div class="menu-item-revealer"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Hero -->
+    <section class="gallery-hero">
+      <h1>Gallery</h1>
+      <p>A curated collection of illustrations, designs, and creative explorations by BYWIBI Studio</p>
+    </section>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-container">
+      <div class="gallery-grid">
+        <!-- Row 1 -->
+        <div class="gallery-item tall">
+          <img src="../assets/img/01.png" alt="Gallery Image 1" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="../assets/img/02.png" alt="Gallery Image 2" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/03.png" alt="Gallery Image 3" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        
+        <!-- Row 2 -->
+        <div class="gallery-item">
+          <img src="../assets/img/04.png" alt="Gallery Image 4" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="../assets/img/05.png" alt="Gallery Image 5" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/06.png" alt="Gallery Image 6" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/07.png" alt="Gallery Image 7" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="gallery-item large">
+          <img src="../assets/img/08.png" alt="Gallery Image 8" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/09.png" alt="Gallery Image 9" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/10.png" alt="Gallery Image 10" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="gallery-item">
+          <img src="../assets/img/11.png" alt="Gallery Image 11" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="../assets/img/12.png" alt="Gallery Image 12" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/13.png" alt="Gallery Image 13" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 5 -->
+        <div class="gallery-item tall">
+          <img src="../assets/img/14.png" alt="Gallery Image 14" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/15.png" alt="Gallery Image 15" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/16.png" alt="Gallery Image 16" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/17.png" alt="Gallery Image 17" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 6 -->
+        <div class="gallery-item">
+          <img src="../assets/img/18.png" alt="Gallery Image 18" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="../assets/img/19.png" alt="Gallery Image 19" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/20.png" alt="Gallery Image 20" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 7 -->
+        <div class="gallery-item">
+          <img src="../assets/img/21.png" alt="Gallery Image 21" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="../assets/img/22.png" alt="Gallery Image 22" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/23.png" alt="Gallery Image 23" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/24.png" alt="Gallery Image 24" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 8 -->
+        <div class="gallery-item wide">
+          <img src="../assets/img/25.png" alt="Gallery Image 25" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/26.png" alt="Gallery Image 26" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/27.png" alt="Gallery Image 27" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 9 -->
+        <div class="gallery-item">
+          <img src="../assets/img/28.png" alt="Gallery Image 28" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="../assets/img/29.png" alt="Gallery Image 29" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/30.png" alt="Gallery Image 30" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/31.png" alt="Gallery Image 31" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 10 -->
+        <div class="gallery-item">
+          <img src="../assets/img/32.png" alt="Gallery Image 32" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="../assets/img/33.png" alt="Gallery Image 33" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/34.png" alt="Gallery Image 34" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 11 -->
+        <div class="gallery-item">
+          <img src="../assets/img/35.png" alt="Gallery Image 35" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/36.png" alt="Gallery Image 36" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item tall">
+          <img src="../assets/img/37.png" alt="Gallery Image 37" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="../assets/img/38.png" alt="Gallery Image 38" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+
+        <!-- Row 12 -->
+        <div class="gallery-item wide">
+          <img src="../assets/img/39.png" alt="Gallery Image 39" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item large">
+          <img src="../assets/img/40.png" alt="Gallery Image 40" loading="lazy">
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox">
+      <div class="lightbox-content">
+        <button class="lightbox-close">&times;</button>
+        <button class="lightbox-nav lightbox-prev">&#8249;</button>
+        <img src="" alt="Gallery Preview">
+        <button class="lightbox-nav lightbox-next">&#8250;</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/gsap.min.js"></script>
+  <script src="../js/CSSRulePlugin.min.js"></script>
+  <script src="../js/script.js"></script>
+  <script src="../js/gallery.js"></script>
+</body>
+</html>
